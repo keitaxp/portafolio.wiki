@@ -1,0 +1,1 @@
+Mi Portafolio es de python con django rest framework , sql server oracle 18c. Consumo una api donde se encuentra alojado los diversos cruds , los llamo por medio de javascript y los aplico en el front end. Es una pagina de tipo restaurante donde se puede administrar los productos , usuarios y cosas habituales en un restaurante.
